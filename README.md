@@ -35,7 +35,7 @@ Um aplicativo web de quiz interativo desenvolvido em Go, que permite aos usuári
 
 ## Como Executar
 
-1. Certifique-se de ter o Go instalado em seu sistema
+1. Ter o Go instalado em seu sistema
 2. Clone este repositório
 3. Navegue até o diretório do projeto
 4. Execute o comando:
